@@ -29,7 +29,7 @@ pkg install python git whois
 
 Clone the repository:
 
-git clone https://github.com/Sirmkid/SIR-MKID-SCAN.git
+git clone https://github.com/Sirmkid/SIR_MKID-Scan.V1.git
 cd SIR-MKID-SCAN
 
 Install:
