@@ -69,7 +69,7 @@ Platform
 - Android
 - Termux
 - Python 3
-
+- kali linux
 Project
 
 Created by SIR_MKID
